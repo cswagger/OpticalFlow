@@ -1,0 +1,156 @@
+{
+  "ball": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.010630351072177292,
+    "num_videos": 90,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "button": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.14953325241804122,
+    "num_videos": 120,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "car": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.019591390434652568,
+    "num_videos": 300,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "caster_wheel": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.027919859718531368,
+    "num_videos": 30,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "clip": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.029830146767199018,
+    "num_videos": 240,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "clock": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.002916844759602098,
+    "num_videos": 150,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "fan": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.06121190022677182,
+    "num_videos": 180,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "gear": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.01917218351736665,
+    "num_videos": 180,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "hinge": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.037759782187640666,
+    "num_videos": 30,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "liquid": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.03357622884213925,
+    "num_videos": 30,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "lock": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.02616514954715967,
+    "num_videos": 120,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "magnet": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.0386606255546212,
+    "num_videos": 60,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "rolling_bearing": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.007713017170317471,
+    "num_videos": 60,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "rubber_band": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.011360661452636122,
+    "num_videos": 60,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "screw": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.007641562586650252,
+    "num_videos": 30,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "servo": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.04819629322737455,
+    "num_videos": 120,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "slide": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.05864052660763264,
+    "num_videos": 60,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "spherical_bearing": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.012132980208843945,
+    "num_videos": 60,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "sticky_roller": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.017588754091411828,
+    "num_videos": 30,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "toothpaste": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.049451818503439424,
+    "num_videos": 90,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "usb": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.05853352025151252,
+    "num_videos": 240,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  },
+  "zipper": {
+    "split": "train",
+    "pctl": 95.0,
+    "ref_frac_width": 0.05507427789270877,
+    "num_videos": 120,
+    "note": "Reference = percentile over (max single-frame step / width) per video."
+  }
+}

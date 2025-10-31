@@ -1,0 +1,93 @@
+ball test insufficient_gas 45
+ball test leakage 45
+ball test norm 45
+ball train 90
+button test no_light 60
+button test norm 60
+button test unable_to_press 60
+button test unable_to_rebound 60
+button test unable_to_rebound_no_light 60
+button train 120
+car test all_wheel_stuck 150
+car test back_wheel_stuck 150
+car test front_wheel_stuck 150
+car test norm 150
+car train 300
+caster_wheel test axle_axis_stuck 15
+caster_wheel test norm 15
+caster_wheel test swivel_axis_stuck 30
+caster_wheel train 30
+clip test norm 120
+clip test unable_to_press 120
+clip test unable_to_rebound 120
+clip train 240
+clock test norm 74
+clock test pointer_stops 75
+clock test vibration 73
+clock train 150
+fan test norm 90
+fan test stuck 88
+fan test uneven_rotation 90
+fan test vibration 90
+fan train 180
+gear test double_not_meshed 90
+gear test norm 90
+gear test single_not_meshed 90
+gear test stuck 90
+gear test triple_not_meshed 90
+gear train 180
+hinge test angle_restricted 30
+hinge test norm 15
+hinge test shaft_off 15
+hinge train 30
+liquid test foreign_object 15
+liquid test norm 15
+liquid test water_out 15
+liquid train 30
+lock test latch_jam 60
+lock test loose 60
+lock test norm 60
+lock train 120
+magnet test degaussing 30
+magnet test norm 30
+magnet test shell_detached 30
+magnet train 60
+rolling_bearing test ball_stuck 4
+rolling_bearing test lack_of_friction 26
+rolling_bearing test norm 30
+rolling_bearing train 60
+rubber_band test crack 30
+rubber_band test norm 30
+rubber_band train 60
+screw test loosen 15
+screw test norm 15
+screw test unable_to_insert 15
+screw train 30
+servo test angle_restricted 60
+servo test no_calibration 60
+servo test norm 60
+servo test vibration 60
+servo train 120
+slide test detach 30
+slide test jam 30
+slide test norm 30
+slide test shedding 60
+slide train 60
+spherical_bearing test internal_block 30
+spherical_bearing test norm 30
+spherical_bearing train 60
+sticky_roller test detach 15
+sticky_roller test norm 15
+sticky_roller test unable_to_rotate 15
+sticky_roller train 30
+toothpaste test leakage 45
+toothpaste test norm 45
+toothpaste train 90
+usb test cover_jam 120
+usb test norm 120
+usb train 240
+zipper test norm 60
+zipper test stuck 60
+zipper test unable_to_close 60
+zipper train 120
+TOTAL 6430

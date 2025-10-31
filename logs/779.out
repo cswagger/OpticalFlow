@@ -1,0 +1,33 @@
+[INFO] Seeds: kmeans=300, extra=100, grid=2000, total=2400 (debug/seeds_hybrid.png)
+[compute] pair 1  avg 3287.4 ms/pair
+[compute] pair 3  avg 2672.1 ms/pair
+[compute] pair 5  avg 2278.6 ms/pair
+[compute] pair 7  avg 2104.4 ms/pair
+[compute] pair 9  avg 1994.2 ms/pair
+[compute] pair 11  avg 2015.0 ms/pair
+[compute] pair 13  avg 2148.6 ms/pair
+[compute] pair 15  avg 2259.7 ms/pair
+[compute] pair 17  avg 2316.8 ms/pair
+[compute] pair 19  avg 2361.8 ms/pair
+[compute] pair 21  avg 2313.3 ms/pair
+[compute] pair 23  avg 2340.7 ms/pair
+[compute] pair 25  avg 2317.3 ms/pair
+[compute] pair 27  avg 2254.2 ms/pair
+[compute] pair 29  avg 2249.6 ms/pair
+[compute] pair 31  avg 2212.0 ms/pair
+[compute] pair 33  avg 2192.7 ms/pair
+[compute] pair 35  avg 2187.6 ms/pair
+[compute] pair 37  avg 2176.8 ms/pair
+[compute] pair 39  avg 2170.4 ms/pair
+[compute] pair 41  avg 2147.5 ms/pair
+[compute] pair 43  avg 2158.4 ms/pair
+[compute] pair 45  avg 2150.6 ms/pair
+[compute] pair 47  avg 2150.4 ms/pair
+[compute] pair 49  avg 2148.7 ms/pair
+[compute] pair 51  avg 2141.8 ms/pair
+[compute] pair 53  avg 2144.7 ms/pair
+[compute] pair 55  avg 2165.2 ms/pair
+[compute] pair 57  avg 2187.3 ms/pair
+[compute] pair 59  avg 2223.1 ms/pair
+[DONE] 59 frame-pairs  avg 2235.4 ms/pair  -> no render
+tracks: (60, 2400, 2)

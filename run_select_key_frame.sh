@@ -1,0 +1,14 @@
+python select_key_frame.py \
+  --tracks_npy /tmp2/b11902027/Phys-AD-Grid-Tracks/ball/test/norm/0000.npy \
+  --dump_json /tmp2/b11902027/KeyFrames/peaks_shoulders.json \
+  --plot /tmp2/b11902027/KeyFrames/keyframes_peaks_shoulders.png \
+  --frame_num 8 \
+  --shoulder_rel 0.5 \
+  --smooth_win 8 \
+  --agg mean \
+  --min_dist 4 \
+  --num_peaks 3 \
+  --num_valley 2 \
+  --priority start_end,peaks,valleys,shoulders,midpoints \
+  --video /tmp2/b11902027/phys-ad/ball/test/norm/0000.mp4 \
+  --save_dir /tmp2/b11902027/KeyFrames/frames/
