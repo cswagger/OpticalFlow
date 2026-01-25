@@ -17,7 +17,7 @@ import requests
 
 # Default model + host/port. Override via args to call_chat() / env var OLLAMA_HOST.
 DEFAULT_MODEL = "qwen2.5vl:7b"
-DEFAULT_HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
+DEFAULT_HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:6666")
 
 def _b64_image(path: str | Path) -> str:
     p = Path(path)
@@ -65,7 +65,19 @@ def call_chat(
       extra_options: dict merged into 'options' (e.g., {"top_p": 0.9}).
       timeout: requests timeout (seconds).
     """
-    url = f"{host.rstrip('/')}/api/chat"
+    # --- normalize host ---
+    # If user sets OLLAMA_HOST="127.0.0.1:6666", add scheme.
+    if not host.startswith("http://") and not host.startswith("https://"):
+        host = "http://" + host
+
+    host = host.rstrip("/")
+
+    # If someone accidentally passed "/api/chat" in host, strip it
+    if host.endswith("/api/chat"):
+        host = host[: -len("/api/chat")]
+
+    url = f"{host}/api/chat"
+    # -----------------------
     options = {"temperature": temperature, "num_ctx": num_ctx}
     if extra_options:
         options.update(extra_options)

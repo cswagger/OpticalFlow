@@ -135,7 +135,11 @@ def main():
     ap.add_argument("--user-file", type=str, default="", help="Path to a file containing the user prompt.")
     # ollama / model options
     ap.add_argument("--model", type=str, default="qwen2.5vl:7b")
-    ap.add_argument("--host", type=str, default=os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434"))
+    ap.add_argument(
+        "--host",
+        type=str,
+        default=os.environ.get("OLLAMA_HOST", "http://127.0.0.1:6666"),
+    )
     ap.add_argument("--temperature", type=float, default=0.2)
     ap.add_argument("--num-ctx", type=int, default=8192)
     ap.add_argument("--stream", action="store_true", help="Stream responses (assembled before writing).")

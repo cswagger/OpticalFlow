@@ -3,8 +3,8 @@ set -euo pipefail
 IFS=$'\n\t'
 
 # ------- config (change defaults here or via flags) -------
-SRC_ROOT="/tmp2/b11902027/phys-ad"
-OUT_ROOT="/tmp2/b11902027/Phys-AD-Grid-Tracks"
+SRC_ROOT="/tmp2/b11902027/trim_videos"
+OUT_ROOT="/tmp2/b11902027/EgoPER"
 PY="python"
 SCRIPT="tracker.py"
 GRID_COL=80
